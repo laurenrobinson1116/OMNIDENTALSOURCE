@@ -1,0 +1,77 @@
+export default function LandingPage() {
+  return (
+    <div className="min-h-screen bg-gray-50 flex flex-col items-center justify-center p-8">
+      {/* Header */}
+      <header className="text-center mb-12">
+        <h1 className="text-4xl font-bold text-gray-800 mb-4">
+          Omni Dental Source
+        </h1>
+        <p className="text-xl text-gray-600">
+          Your one source for dental insurance clarity.
+        </p>
+      </header>
+
+      {/* Hero Section */}
+      <section className="bg-white shadow-lg rounded-2xl p-8 max-w-3xl w-full mb-12">
+        <h2 className="text-2xl font-semibold text-gray-800 mb-4">
+          Stop waiting on hold. Start verifying in minutes.
+        </h2>
+        <p className="text-gray-600 mb-6">
+          Omni Dental Source brings eligibility and treatment history together in one secure, HIPAA-compliant portal. Built for dental billers, by dental billers.
+        </p>
+        <button className="bg-teal-600 hover:bg-teal-700 text-white px-6 py-3 rounded-xl shadow-md font-medium">
+          Request Early Access
+        </button>
+      </section>
+
+      {/* Benefits Section */}
+      <section className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl w-full mb-12">
+        <div className="bg-white rounded-2xl shadow p-6">
+          <h3 className="text-lg font-semibold mb-2 text-gray-800">All-in-One</h3>
+          <p className="text-gray-600">Eligibility, benefits, and treatment history in one place.</p>
+        </div>
+        <div className="bg-white rounded-2xl shadow p-6">
+          <h3 className="text-lg font-semibold mb-2 text-gray-800">Time-Saving</h3>
+          <p className="text-gray-600">Skip the long hold times—verify coverage in minutes.</p>
+        </div>
+        <div className="bg-white rounded-2xl shadow p-6">
+          <h3 className="text-lg font-semibold mb-2 text-gray-800">HIPAA-Compliant</h3>
+          <p className="text-gray-600">Secure, encrypted, and built with compliance at the core.</p>
+        </div>
+      </section>
+
+      {/* Contact Form */}
+      <section className="bg-white rounded-2xl shadow-lg p-8 max-w-3xl w-full">
+        <h2 className="text-2xl font-semibold text-gray-800 mb-4">Get in Touch</h2>
+        <form className="grid gap-4">
+          <input
+            type="text"
+            placeholder="Your Name"
+            className="border rounded-xl p-3 focus:outline-none focus:ring-2 focus:ring-teal-500"
+          />
+          <input
+            type="email"
+            placeholder="Your Email"
+            className="border rounded-xl p-3 focus:outline-none focus:ring-2 focus:ring-teal-500"
+          />
+          <textarea
+            placeholder="Your Message"
+            rows="4"
+            className="border rounded-xl p-3 focus:outline-none focus:ring-2 focus:ring-teal-500"
+          ></textarea>
+          <button
+            type="submit"
+            className="bg-teal-600 hover:bg-teal-700 text-white px-6 py-3 rounded-xl shadow-md font-medium"
+          >
+            Send Message
+          </button>
+        </form>
+      </section>
+
+      {/* Footer */}
+      <footer className="mt-12 text-gray-500 text-sm">
+        © {new Date().getFullYear()} Omni Dental Source. All rights reserved.
+      </footer>
+    </div>
+  );
+}
